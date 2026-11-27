@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — Catherine Jade Original</title>
+  <meta name="description"
+    content="Learn about Catherine Jade Original — her BSIT journey, technical skills, tools, and education timeline." />
+  <meta property="og:title" content="About Me — Catherine Jade Original" />
+  <meta property="og:description"
+    content="BSIT student at West Visayas State University developing skills in web development, database management, and AI automation." />
+  <meta property="og:type" content="website" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cjo-portfolio-theme');
+        if (
+          saved === 'dark' ||
+          (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) { }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="bg-shape bg-shape-1"></span>
+    <span class="bg-shape bg-shape-2"></span>
+    <span class="bg-shape bg-shape-3"></span>
+    <span class="bg-shape bg-shape-4"></span>
+    <span class="bg-shape bg-shape-5"></span>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-mark">Jade Original</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link is-active" aria-current="page">About</a></li>
+          <li><a href="works.html" class="nav-link">Works</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode"
+          aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="about.html" class="mobile-nav-link is-active" aria-current="page">About</a></li>
+          <li><a href="works.html" class="mobile-nav-link">Works</a></li>
+          <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">About Me</span>
+        <h1>Curious student, builder at heart.</h1>
+        <p class="section-lead">
+          A closer look at my journey in Information Technology, the skills I practice daily, and
+          how I approach building useful systems.
+        </p>
+      </div>
+    </section>
+
+    <!-- Story & Portrait Section -->
+    <section class="section">
+      <div class="container">
+        <div class="about-story-grid">
+          <figure class="about-photo-frame reveal">
+            <img src="assets/images/jadie.jpg"
+              alt="Portrait of Catherine Jade Original working on her laptop with a notebook"
+              referrerpolicy="no-referrer" />
+            <figcaption class="about-photo-caption">
+              Catherine Jade Original — BSIT Student, West Visayas State University - Lambunao Campus
+            </figcaption>
+          </figure>
+
+          <div class="story-copy reveal">
+            <h2>My Story</h2>
+            <p>
+              I'm a graduating Bachelor of Science in Information Technology student majoring in Software Technology,
+              with a strong interest in web development, technology, and creating practical digital solutions. I enjoy
+              exploring new tools, learning different technologies, and turning ideas into functional systems that
+              address real-world needs.
+            </p>
+            <p>
+              My journey in IT started with curiosity about how websites, applications, and information systems work
+              behind the scenes. Over time, this interest grew into developing web interfaces using HTML, CSS, and
+              JavaScript, working with PHP and MySQL databases, and exploring how technology can make everyday processes
+              more efficient.
+            </p>
+            <p>
+              I'm continuously growing as an aspiring IT professional through academic projects, hands-on experience,
+              collaboration, and self-learning. I'm also interested in exploring emerging technologies, particularly AI
+              and automation. I value creativity, adaptability, and continuous improvement, and I aim to develop
+              solutions that are not only functional but also reliable, user-friendly, and meaningful.
+            </p>
+
+            <div class="facts-grid">
+              <div>
+                <span class="fact-label">Full Name</span>
+                <span class="fact-value">Catherine Jade Original</span>
+              </div>
+              <div>
+                <span class="fact-label">Degree Program</span>
+                <span class="fact-value">BS Information Technology</span>
+              </div>
+              <div>
+                <span class="fact-label">University</span>
+                <span class="fact-value">WVSU — Lambunao Campus</span>
+              </div>
+              <div>
+                <span class="fact-label">Email</span>
+                <span class="fact-value">catherinejade.original@wvsu.edu.ph</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Progress Section -->
+    <section class="section section-bordered" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Capabilities</span>
+            <h2 class="section-title">Technical skills &amp; core strengths</h2>
+            <p class="section-lead">
+              Areas I actively practice across academic coursework, group systems, and independent
+              study.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-bars reveal">
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">Web Development (HTML5, CSS3, Responsive UI)</span>
+                <span class="skill-percent tabular-nums">85%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="Web Development proficiency" aria-valuenow="85"
+                aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" data-level="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">Problem-Solving &amp; Systems Thinking</span>
+                <span class="skill-percent tabular-nums">84%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="Problem-Solving proficiency" aria-valuenow="84"
+                aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" data-level="84"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">Database Management (SQL, MySQL, Schema Design)</span>
+                <span class="skill-percent tabular-nums">80%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="Database Management proficiency"
+                aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" data-level="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">Basic Programming (JavaScript, Python, Java)</span>
+                <span class="skill-percent tabular-nums">67%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="Basic Programming proficiency" aria-valuenow="67"
+                aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" data-level="67"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">AI &amp; Automation Workflows</span>
+                <span class="skill-percent tabular-nums">75%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="AI and Automation proficiency" aria-valuenow="75"
+                aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" data-level="75"></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="tools-panel reveal" aria-label="Technologies and tools">
+            <h3>Tools &amp; Stack</h3>
+
+            <div class="tool-group">
+              <div class="tool-group-title">Frontend &amp; Markup</div>
+              <p class="tool-group-items">
+                HTML5 · CSS3 · Flexbox &amp; Grid · Vanilla JavaScript · Responsive Design
+              </p>
+            </div>
+
+            <div class="tool-group">
+              <div class="tool-group-title">Programming &amp; Data</div>
+              <p class="tool-group-items">
+                SQL · MySQL · Relational Schema Modeling · Python · Java Basics · PHP
+              </p>
+            </div>
+
+            <div class="tool-group">
+              <div class="tool-group-title">AI &amp; Productivity</div>
+              <p class="tool-group-items">
+                Prompt Engineering · Task Automation · Workflow Design · Git &amp; GitHub
+              </p>
+            </div>
+
+            <div class="tool-group">
+              <div class="tool-group-title">Collaboration &amp; UI</div>
+              <p class="tool-group-items">
+                VS Code · Figma Wireframing · Documentation
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience Timeline -->
+    <section class="section section-bordered" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Journey</span>
+            <h2 class="section-title">Education &amp; project experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-period tabular-nums">2025 - Present</div>
+            <h3 class="timeline-role">Fourth Year College</h3>
+            <p class="timeline-org">Aspiring IT Professional</p>
+            <p>
+              Developing practical skills in web development, UI design, database
+              management, and programming. Experienced in building responsive
+              web interfaces, designing relational databases, and collaborating
+              on academic projects that address real-world problems. Continuously
+              expanding technical knowledge through hands-on development and
+              independent learning. Here, our team also developed a MSWDO Program Monitoring Data-Driven Decision
+              Support System, which is a web-based application that allows the MSWDO to monitor and track the progress
+              of their programs and services. The system also provides data-driven insights that can help the MSWDO make
+              informed decisions about their programs and services.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-period tabular-nums">2023 - 2024</div>
+            <h3 class="timeline-role">Second Year - Third Year College</h3>
+            <p class="timeline-org">Student Systems Developer &amp; Collaborator</p>
+            <p>
+              Collaborated with fellow IT students to design relational databases, develop multi-page web interfaces,
+              and test functional applications that address real-world problems through academic projects.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-period tabular-nums">2022</div>
+            <h3 class="timeline-role">First Year College</h3>
+            <p class="timeline-org">Python Fundamentals</p>
+            <p>
+              Gained basic knowledge of Python programming, including fundamental syntax, variables, data types, and
+              basic programming concepts.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-period tabular-nums">2016 - 2019</div>
+            <h3 class="timeline-role">Junior High School</h3>
+            <p class="timeline-org">Foundational Networking</p>
+            <p>
+              Specialized in ICT, focusing on computer networking, hardware and software troubleshooting, and essential
+              technical support skills.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year" class="tabular-nums">2026</span> Catherine Jade Original
+
+      </p>
+      <div class="footer-links">
+        <a href="mailto:catherinejade.original@wvsu.edu.ph">catherinejade.original@wvsu.edu.ph</a>
+        <a href="https://github.com/catherinejadeoriginal-wvsulc" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
