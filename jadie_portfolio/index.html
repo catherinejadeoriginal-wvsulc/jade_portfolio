@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catherine Jade Original — BSIT Student &amp; Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Catherine Jade Original, a BSIT student passionate about web development, database management, problem-solving, and AI automation."
+    />
+    <meta property="og:title" content="Catherine Jade Original — BSIT Student & Web Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Catherine Jade Original, a BSIT student building web applications, structured database systems, and automated workflows."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Prevent theme flash when navigating between pages -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cjo-portfolio-theme');
+          if (
+            saved === 'dark' ||
+            (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          ) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="bg-shape bg-shape-1"></span>
+      <span class="bg-shape bg-shape-2"></span>
+      <span class="bg-shape bg-shape-3"></span>
+      <span class="bg-shape bg-shape-4"></span>
+      <span class="bg-shape bg-shape-5"></span>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Shared Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand-mark">Jade Original</a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="works.html" class="nav-link">Works</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <svg
+              class="icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg
+              class="icon-sun"
+              style="display: none"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <span class="theme-label">Dark</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+        <div class="container">
+          <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link is-active" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="works.html" class="mobile-nav-link">Works</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <p class="hero-kicker">BSIT Student · West Visayas State University - Lambunao Campus</p>
+              <h1 id="hero-name" class="hero-title" aria-label="Catherine Jade Original">
+                Catherine Jade Original
+              </h1>
+              <p class="hero-role"> Full Stack Web Developer &amp; Systems Builder</p>
+              <p class="hero-tagline">
+                Learning by building practical web applications, clean interfaces, and structured
+                systems designed to solve real-world problems.
+              </p>
+              <div class="hero-actions">
+                <a href="works.html" class="btn btn-primary">View My Work</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <img
+                src="assets/images/jade.png"
+                alt="Catherine Jade Original studying and writing code at a desk with a laptop and notebook"
+                referrerpolicy="no-referrer"
+              />
+              <div class="media-caption">
+                Building web &amp; database solutions through academic projects and self-learning.
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Column Snapshot Row -->
+          <div class="snapshot-strip reveal">
+            <div class="snapshot-item">
+              <span class="snapshot-label">Program</span>
+              <span class="snapshot-value">BS Information Technology</span>
+            </div>
+            <div class="snapshot-item">
+              <span class="snapshot-label">Core Focus</span>
+              <span class="snapshot-value">Web &amp; System Development</span>
+            </div>
+            <div class="snapshot-item">
+              <span class="snapshot-label">Mindset</span>
+              <span class="snapshot-value">Continuous Self-Learner</span>
+            </div>
+            <div class="snapshot-item">
+              <span class="snapshot-label">GitHub</span>
+              <span class="snapshot-value">@catherinejadeoriginal-wvsulc</span>
+            </div> 
+          </div>
+        </div>
+      </section>
+
+      <!-- Short Intro & Capabilities Section -->
+      <section class="section section-bordered" id="intro">
+        <div class="container">
+          <div class="intro-layout">
+            <div class="intro-prose reveal">
+              <span class="section-kicker">Introduction</span>
+              <h2 class="section-title">Growing through curiosity and hands-on code.</h2>
+              <p>
+                I'm a BSIT student passionate about technology and web development. I enjoy
+                learning new things, exploring different technologies, and building systems that
+                can solve real-world problems.
+              </p>
+              <p>
+                Every school project, team collaboration, and late-night debugging session helps me
+                sharpen my programming fundamentals and think more clearly about how software
+                serves people.
+              </p>
+              <div>
+                <a href="about.html" class="text-link">Read my full story &rarr;</a>
+              </div>
+            </div>
+
+            <div class="capability-list reveal">
+              <article class="capability-item">
+                <div class="capability-index tabular-nums">01</div>
+                <h3>Web Development</h3>
+                <p>
+                  Crafting clean, semantic HTML5 pages, responsive CSS Grid/Flexbox layouts, and
+                  interactive vanilla JavaScript interfaces.
+                </p>
+              </article>
+
+              <article class="capability-item">
+                <div class="capability-index tabular-nums">02</div>
+                <h3>Basic Programming</h3>
+                <p>
+                  Applying structured logic, loops, functions, and modular code practices to build
+                  reliable academic and personal tools using Python language.
+                </p>
+              </article>
+
+              <article class="capability-item">
+                <div class="capability-index tabular-nums">03</div>
+                <h3>Database Management</h3>
+                <p>
+                  Designing normalized relational tables, writing clear SQL queries, and organizing
+                  data.
+                </p>
+              </article>
+
+              <article class="capability-item">
+                <div class="capability-index tabular-nums">04</div>
+                <h3>Problem-Solving</h3>
+                <p>
+                  Breaking down complex requirements into manageable steps, debugging methodically,
+                  and iterating with feedback.
+                </p>
+              </article>
+
+              <article class="capability-item">
+                <div class="capability-index tabular-nums">05</div>
+                <h3>AI &amp; Automation</h3>
+                <p>
+                  Exploring modern AI-assisted workflows and smart automation concepts to streamline
+                  repetitive tasks and boost productivity.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section class="section section-bordered" id="featured-works">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="section-kicker">Featured Projects</span>
+              <h2 class="section-title">Selected student &amp; personal builds</h2>
+              <p class="section-lead">
+                A few recent web, database, and automation projects demonstrating how I apply my
+                coursework and self-study.
+              </p>
+            </div>
+            <a href="works.html" class="text-link">Explore all works &rarr;</a>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/images/resto.png"
+                  alt="Restaurant Reservation System displayed on a laptop on a stone desk"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Restaurant Reservation Management System</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Web</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">2026</span>
+                </div>
+                <h3 class="project-title">Restaurant Reservation Management System</h3>
+                <p class="project-desc">
+                A Restaurant Management System designed to make dining more convenient by allowing customers to browse
+                the menu and place their orders online in advance. It helps reduce long queues and waiting times,
+                providing a faster, easier, and more efficient ordering experience.
+                </p>
+                <div class="project-tools">
+                  <span class="project-stack">MySQL · SQL · PHP · HTML/CSS</span>
+                  <a href="works.html?category=Web" class="project-action-btn">View in Works &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/images/neural.png"
+                  alt="Neural Runner game interface displayed on a laptop with a webcam"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Neural Runner</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Other</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">2026</span>
+                </div>
+                <h3 class="project-title">Neural Runner</h3>
+                <p class="project-desc">
+                An interactive endless runner game inspired by Google's offline Dinosaur Game. It allows players to
+                control the character using keyboard inputs or facial expressions detected through a webcam, powered by
+                Google's Teachable Machine.
+                </p>
+                <div class="project-tools">
+                  <span class="project-stack">Typescript</span>
+                  <a href="works.html?category=Other" class="project-action-btn">View in Works &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/images/school.png"
+                  alt="Scholarship System shown on a desktop display"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Scholarship Management System</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Web</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">2026</span>
+                </div>
+                <h3 class="project-title">Scholarship Management System</h3>
+                <p class="project-desc">
+                A Scholarship Management System that allows students to apply for scholarships online and track their
+                application status while helping administrators manage applications and student records efficiently.
+                </p>
+                <div class="project-tools">
+                  <span class="project-stack">MySQL · SQL · PHP · HTML/CSS</span>
+                  <a href="works.html?category=Web" class="project-action-btn">View in Works &rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Callout Section -->
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <div>
+              <h2>Interested in collaborating on a project?</h2>
+              <p>
+                I'm open to student collaborations, web development practice projects, and learning
+                opportunities.
+              </p>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="footer-year" class="tabular-nums">2026</span> Catherine Jade Original
+        
+        </p>
+        <div class="footer-links">
+          <a href="mailto:catherinejade.original@wvsu.edu.ph">catherinejade.original@wvsu.edu.ph</a>
+          <a
+            href="https://github.com/catherinejadeoriginal-wvsulc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
